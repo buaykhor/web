@@ -1,0 +1,56 @@
+header{
+    background-color: rgba(11, 84, 84, 0.288);
+    color: white;
+    padding: 20px;
+    font-size: 100px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+}
+.nav ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 30px;
+    font-size: 100px;
+
+}
+.photo{
+    display: flex;
+    
+    width: 1000px;
+    border-radius: 400px;
+    height: 850px;
+    margin-left: 3000px;
+}
+.about{
+    text-align: center;
+    font-size: 100px;
+}
+.skills{
+    text-align: center;
+    font-size: 100px;
+}
+.skills ul{
+    list-style: none;
+}
+.contact{
+     text-align: center;
+     font-size: 100px;
+}
+.contact ul{
+    list-style: none;
+    font-size: 100px;
+}
+body{
+    background-image: url(./thought-catalog-505eectW54k-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: black;
+    background-attachment: fixed;
+}
+a{
+    text-decoration: none;
+}
